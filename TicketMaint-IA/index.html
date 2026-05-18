@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TicketMaint IA</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- PDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- MENU -->
+    <aside class="sidebar">
+
+        <h1>TicketMaint IA</h1>
+
+        <button onclick="mostrarTela('dashboard')">
+            Dashboard
+        </button>
+
+        <button onclick="mostrarTela('chamados')">
+            Chamados
+        </button>
+
+        <button onclick="mostrarTela('ia')">
+            Gerente IA
+        </button>
+
+        <button onclick="gerarPDF()">
+            Gerar PDF
+        </button>
+
+    </aside>
+
+    <!-- CONTEÚDO -->
+    <main class="content">
+
+        <!-- DASHBOARD -->
+        <section id="dashboard" class="tela ativa">
+
+            <h2>Dashboard Geral</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3 id="totalChamados">0</h3>
+                    <p>Total de Chamados</p>
+                </div>
+
+                <div class="card">
+                    <h3 id="altaPrioridade">0</h3>
+                    <p>Alta Prioridade</p>
+                </div>
+
+                <div class="card">
+                    <h3 id="maquinaCritica">-</h3>
+                    <p>Máquina Crítica</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CHAMADOS -->
+        <section id="chamados" class="tela">
+
+            <h2>Abrir Chamado</h2>
+
+            <div class="formulario">
+
+                <input type="text" id="maquina" placeholder="Nome da máquina">
+
+                <select id="gravidade">
+                    <option>Baixa</option>
+                    <option>Média</option>
+                    <option>Alta</option>
+                </select>
+
+                <textarea id="descricao" placeholder="Descrição do problema"></textarea>
+
+                <button onclick="abrirChamado()">
+                    Abrir Chamado
+                </button>
+
+            </div>
+
+            <div id="listaChamados" class="lista"></div>
+
+        </section>
+
+        <!-- IA -->
+        <section id="ia" class="tela">
+
+            <h2>Gerente IA</h2>
+
+            <div class="ia-box">
+
+                <p id="analiseIA">
+                    Nenhuma análise feita.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

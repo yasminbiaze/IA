@@ -1,0 +1,187 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#07111f;
+    color:white;
+}
+
+.container{
+    display:flex;
+    min-height:100vh;
+}
+
+/* MENU */
+
+.sidebar{
+    width:260px;
+    background:#0b1d36;
+    padding:30px;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    border-right:2px solid #2563eb;
+}
+
+.sidebar h1{
+    color:#60a5fa;
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+.sidebar button{
+    background:#112b4a;
+    border:none;
+    padding:16px;
+    border-radius:16px;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.sidebar button:hover{
+    background:#2563eb;
+    transform:translateY(-3px);
+}
+
+/* CONTEÚDO */
+
+.content{
+    flex:1;
+    padding:40px;
+}
+
+.tela{
+    display:none;
+}
+
+.ativa{
+    display:block;
+}
+
+/* CARDS */
+
+.cards{
+    margin-top:30px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#112b4a;
+    padding:30px;
+    border-radius:24px;
+    box-shadow:0 0 15px rgba(0,0,0,0.3);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    font-size:50px;
+    color:#60a5fa;
+}
+
+.card p{
+    margin-top:10px;
+    color:#bfdbfe;
+}
+
+/* FORMULÁRIO */
+
+.formulario{
+    margin-top:30px;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea{
+    background:#112b4a;
+    border:none;
+    padding:18px;
+    border-radius:16px;
+    color:white;
+    font-size:16px;
+}
+
+textarea{
+    resize:none;
+    height:120px;
+}
+
+.formulario button{
+    background:#2563eb;
+    border:none;
+    padding:18px;
+    border-radius:16px;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.formulario button:hover{
+    transform:scale(1.02);
+}
+
+/* LISTA */
+
+.lista{
+    margin-top:30px;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.chamado{
+    background:#112b4a;
+    padding:20px;
+    border-radius:20px;
+    border-left:8px solid #60a5fa;
+}
+
+.chamado h3{
+    margin-bottom:10px;
+}
+
+.chamado span{
+    background:#07111f;
+    padding:8px 15px;
+    border-radius:12px;
+    display:inline-block;
+    margin-top:10px;
+}
+
+/* IA */
+
+.ia-box{
+    margin-top:30px;
+    background:#112b4a;
+    padding:30px;
+    border-radius:24px;
+    line-height:1.8;
+    font-size:18px;
+}
+
+@media(max-width:900px){
+
+    .container{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+    }
+
+}
